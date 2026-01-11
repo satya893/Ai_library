@@ -1,0 +1,196 @@
+[
+  {
+    "model": "Nata.category",
+    "pk": 1,
+    "fields": {
+      "name": "Chat-based AI",
+      "description": "Conversational AI tools"
+    }
+  },
+  {
+    "model": "Nata.category",
+    "pk": 2,
+    "fields": {
+      "name": "Research-based AI",
+      "description": "Academic and research tools"
+    }
+  },
+  {
+    "model": "Nata.category",
+    "pk": 3,
+    "fields": {
+      "name": "Video Generation AI",
+      "description": "Text to video and AI video tools"
+    }
+  },
+  {
+    "model": "Nata.category",
+    "pk": 4,
+    "fields": {
+      "name": "Image Generation AI",
+      "description": "AI image creation tools"
+    }
+  },
+  {
+    "model": "Nata.category",
+    "pk": 5,
+    "fields": {
+      "name": "Coding AI",
+      "description": "Programming assistants"
+    }
+  },
+
+  {
+    "model": "Nata.usecase",
+    "pk": 1,
+    "fields": {
+      "title": "General chatting",
+      "example": "Answer my questions like a human"
+    }
+  },
+  {
+    "model": "Nata.usecase",
+    "pk": 2,
+    "fields": {
+      "title": "Write code",
+      "example": "Generate Python or Java code"
+    }
+  },
+  {
+    "model": "Nata.usecase",
+    "pk": 3,
+    "fields": {
+      "title": "Research paper analysis",
+      "example": "Summarize a research paper"
+    }
+  },
+  {
+    "model": "Nata.usecase",
+    "pk": 4,
+    "fields": {
+      "title": "Create video",
+      "example": "Generate video from text"
+    }
+  },
+
+  {
+    "model": "Nata.aitool",
+    "pk": 1,
+    "fields": {
+      "name": "ChatGPT",
+      "category": 1,
+      "description": "Conversational AI for chat, coding, and writing",
+      "website": "https://chat.openai.com",
+      "pricing": "Freemium",
+      "use_cases": [1, 2]
+    }
+  },
+  {
+    "model": "Nata.aitool",
+    "pk": 2,
+    "fields": {
+      "name": "Claude",
+      "category": 1,
+      "description": "AI for long documents and reasoning",
+      "website": "https://claude.ai",
+      "pricing": "Freemium",
+      "use_cases": [1]
+    }
+  },
+  {
+    "model": "Nata.aitool",
+    "pk": 3,
+    "fields": {
+      "name": "Gemini",
+      "category": 1,
+      "description": "Google AI chat and productivity assistant",
+      "website": "https://gemini.google.com",
+      "pricing": "Freemium",
+      "use_cases": [1, 2]
+    }
+  },
+  {
+    "model": "Nata.aitool",
+    "pk": 4,
+    "fields": {
+      "name": "Perplexity AI",
+      "category": 2,
+      "description": "AI-powered research and search engine",
+      "website": "https://www.perplexity.ai",
+      "pricing": "Freemium",
+      "use_cases": [3]
+    }
+  },
+  {
+    "model": "Nata.aitool",
+    "pk": 5,
+    "fields": {
+      "name": "Elicit",
+      "category": 2,
+      "description": "AI research assistant for papers",
+      "website": "https://elicit.org",
+      "pricing": "Free",
+      "use_cases": [3]
+    }
+  },
+  {
+    "model": "Nata.aitool",
+    "pk": 6,
+    "fields": {
+      "name": "Runway",
+      "category": 3,
+      "description": "AI video generation and editing",
+      "website": "https://runwayml.com",
+      "pricing": "Paid",
+      "use_cases": [4]
+    }
+  },
+  {
+    "model": "Nata.aitool",
+    "pk": 7,
+    "fields": {
+      "name": "Pika",
+      "category": 3,
+      "description": "Text to video AI generation",
+      "website": "https://pika.art",
+      "pricing": "Freemium",
+      "use_cases": [4]
+    }
+  },
+  {
+    "model": "Nata.aitool",
+    "pk": 8,
+    "fields": {
+      "name": "Midjourney",
+      "category": 4,
+      "description": "High-quality AI image generation",
+      "website": "https://www.midjourney.com",
+      "pricing": "Paid",
+      "use_cases": [4]
+    }
+  },
+  {
+    "model": "Nata.aitool",
+    "pk": 9,
+    "fields": {
+      "name": "DALL·E",
+      "category": 4,
+      "description": "Text to image AI by OpenAI",
+      "website": "https://openai.com/dall-e",
+      "pricing": "Freemium",
+      "use_cases": [4]
+    }
+  },
+  {
+    "model": "Nata.aitool",
+    "pk": 10,
+    "fields": {
+      "name": "GitHub Copilot",
+      "category": 5,
+      "description": "AI coding assistant",
+      "website": "https://github.com/features/copilot",
+      "pricing": "Paid",
+      "use_cases": [2]
+    }
+  }
+]

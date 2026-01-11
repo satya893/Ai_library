@@ -1,0 +1,46 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}AI Library - Nata{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}?v=1.1">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="{% url 'landing' %}" class="nav-brand">
+            <span>✨</span> Nata AI
+        </a>
+        <div class="nav-links">
+        {% if user.is_authenticated %}
+                <a href="{% url 'home' %}" class="nav-link">Dashboard</a>
+                <a href="{% url 'my_library' %}" class="nav-link">My Library</a>
+                <a href="{% url 'random_tool' %}" class="nav-link" target="_blank">🎲 Surprise Me</a>
+                <span class="nav-link" style="color: var(--primary-color);">Hi, {{ user.username }}</span>
+                <a href="{% url 'logout' %}" class="nav-link" style="color: #ef4444;">Logout</a>
+            {% else %}
+                <a href="{% url 'landing' %}" class="nav-link">Home</a>
+                <a href="{% url 'login' %}" class="nav-link">Login</a>
+                <a href="{% url 'register' %}" class="nav-link">Register</a>
+            {% endif %}
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle Theme" title="Toggle Dark/Light Mode">
+                <span>🌙</span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Nata AI Library. All rights reserved.</p>
+    </footer>
+
+    <script src="{% static 'js/scripts.js' %}?v=1.1"></script>
+</body>
+</html>
